@@ -1,0 +1,2 @@
+# No external dependencies — stdlib only
+# threading, time, datetime — all built-in Python modules
